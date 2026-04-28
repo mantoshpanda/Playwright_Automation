@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5692","Browser Context Tescase","","2026-04-23","passed","2026-04-23","","UiBasicTests.spec.js","",""
+"","3488","has title","","2026-04-23","passed","2026-04-23","","example.spec.js","",""
+"","4352","Child Windows Handling","","2026-04-23","passed","2026-04-23","","UiBasicTests.spec.js","",""
+"","1846","Page Context Playwright Test","","2026-04-23","passed","2026-04-23","","UiBasicTests.spec.js","",""
+"","11784","Client App Login","","2026-04-23","passed","2026-04-23","","ClientApp.spec.js","",""
+"","4779","UI controls","","2026-04-23","passed","2026-04-23","","UiBasicTests.spec.js","",""
+"","1513","get started link","","2026-04-23","passed","2026-04-23","","example.spec.js","",""
